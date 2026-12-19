@@ -5227,7 +5227,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="" vertex="1">
-          <mxGeometry height="348.41" width="243" x="333.58" y="706.59" as="geometry" />
+          <mxGeometry height="348.41" width="243" x="236" y="708.59" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-36" edge="1" parent="1" source="orty5JM2cv2-Qt46-rc5-38" style="endArrow=block;startArrow=block;html=1;fontSize=15;fontColor=#333333;strokeColor=#177245;strokeWidth=2;endFill=1;startFill=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="owEUq7No_H7rgTF8rnpy-5" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -5236,22 +5236,22 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-37" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Quicksand;FType=g;fontStyle=1;fontSize=15;fontColor=#0E452A;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;MCP, Glab&lt;/font&gt;" vertex="1">
-          <mxGeometry height="20" width="170.81" x="587.58" y="863" as="geometry" />
+          <mxGeometry height="20" width="170.81" x="466.00000000000006" y="867" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeWidth=3;" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;Claude&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Code&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="60" width="120" x="397.58" y="865" as="geometry" />
+          <mxGeometry height="60" width="120" x="300" y="867" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-39" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;strokeWidth=2;" value="&lt;font style=&quot;font-size: 16px;&quot;&gt;개발자&lt;/font&gt;" vertex="1">
-          <mxGeometry height="72.19" width="38" x="408.58" y="741" as="geometry" />
+          <mxGeometry height="72.19" width="38" x="311" y="743" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-40" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Quicksand;FType=g;fontStyle=1;fontSize=15;fontColor=#0E452A;" value="&lt;span style=&quot;font-size: 24px;&quot;&gt;Developer&lt;/span&gt;" vertex="1">
-          <mxGeometry height="20" width="170.81" x="374.58" y="665" as="geometry" />
+          <mxGeometry height="20" width="170.81" x="277" y="667" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Milestone&lt;/font&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Epic&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Approve&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="72.19" width="60" x="455.58" y="749" as="geometry" />
+          <mxGeometry height="72.19" width="60" x="358" y="751" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Issue&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Task&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Comment&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;MR&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Branch&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 15px;&quot;&gt;Commit&lt;/span&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="107" width="80.5" x="425.08" y="928.31" as="geometry" />
+          <mxGeometry height="107" width="80.5" x="327.5" y="930.31" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-47" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontColor=#E7F6E5;fillColor=#E7F6E5;strokeWidth=2;strokeColor=#177245;" value="Dev" vertex="1">
           <mxGeometry height="70" width="570" x="816.9800000000001" y="1104" as="geometry" />
@@ -5260,10 +5260,10 @@
           <mxGeometry height="20" width="170.81" x="1024.74" y="1129" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-50" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;" value="" vertex="1">
-          <mxGeometry height="119" width="263" x="323.58" y="1082" as="geometry" />
+          <mxGeometry height="119" width="263" x="226" y="1084" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-51" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Quicksand;FType=g;fontStyle=1;fontSize=15;fontColor=#0E452A;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;AI 네이티브 개발 프로세스&lt;/font&gt;" vertex="1">
-          <mxGeometry height="20" width="275" x="317.58" y="1129.5" as="geometry" />
+          <mxGeometry height="20" width="275" x="220" y="1131.5" as="geometry" />
         </mxCell>
         <mxCell id="orty5JM2cv2-Qt46-rc5-52" edge="1" parent="1" source="orty5JM2cv2-Qt46-rc5-50" style="endArrow=block;startArrow=none;html=1;fontSize=15;fontColor=#333333;strokeColor=#177245;strokeWidth=2;endFill=1;startFill=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="orty5JM2cv2-Qt46-rc5-47" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
